@@ -12,6 +12,7 @@ site/
 .venv/
 venv/
 .devtools/
+.compat-*/
 .env
 .secrets/
 outputs/

@@ -1,4 +1,4 @@
-"""Strict, zero-dependency run configuration."""
+"""Strict run configuration with Python 3.10 TOML compatibility."""
 
 from __future__ import annotations
 
@@ -8,7 +8,10 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
-import tomllib
+try:
+    import tomllib
+except ModuleNotFoundError:  # Python 3.10
+    import tomli as tomllib
 
 from skillgit.errors import ConfigurationError
 from skillgit.utils import redact_mapping

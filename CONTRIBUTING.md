@@ -4,7 +4,8 @@ Thank you for helping improve federated skill evolution.
 
 ## Development setup
 
-The reference core uses only the Python standard library:
+The core uses the Python standard library, plus the `tomli` backport on
+Python 3.10:
 
 ```bash
 python -m unittest discover -s tests -v

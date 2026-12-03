@@ -16,9 +16,10 @@ population validates it.
 
 This repository is the reference implementation of
 *SkillGit: Federated Skill Evolution via Version Control*. It is designed for
-protocol research and practical integration: the core package has no runtime
-dependencies, the mock path runs end to end offline, and an OpenAI-compatible
-backend is included for real experiments.
+protocol research and practical integration: the core has no provider SDK
+dependency, the mock path runs end to end offline, and an OpenAI-compatible
+backend is included for real experiments. Python 3.10 installs the `tomli`
+TOML-parser backport; Python 3.11+ uses the standard library.
 
 > **Research software.** SkillGit reduces payload-level privacy risk but does
 > not provide differential privacy or protection against inference from a

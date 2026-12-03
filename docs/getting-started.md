@@ -3,7 +3,8 @@
 ## Requirements
 
 - Python 3.10 or newer.
-- No runtime dependencies for the core and offline demo.
+- No provider SDK dependency for the core and offline demo.
+- Python 3.10 installs `tomli`; later versions use standard-library `tomllib`.
 - A model endpoint is required only for real model-backed runs.
 
 ## Install from a source checkout
