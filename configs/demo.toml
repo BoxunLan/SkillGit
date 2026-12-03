@@ -1,0 +1,29 @@
+[run]
+name = "synthetic-demo"
+seed = 7
+output_dir = "../outputs/demo"
+
+[data]
+train = "../examples/data/train.jsonl"
+validation = "../examples/data/validation.jsonl"
+test = "../examples/data/test.jsonl"
+initial_skill = "../examples/skill.md"
+num_clients = 3
+partition_key = "type"
+
+[protocol]
+max_rounds = 4
+stop_after_consecutive_rejections = 2
+participation_rate = 0.67
+edit_budget_start = 4
+edit_budget_end = 2
+max_document_tokens = 4000
+max_experience_entries = 120
+privacy_max_attempts = 2
+validation_tolerance = 0.000000000001
+train_items_per_round = 6
+
+[backend]
+kind = "demo"
+model = "deterministic-demo"
+privacy_mode = "literal"

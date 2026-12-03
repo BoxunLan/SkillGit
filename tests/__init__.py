@@ -1,0 +1,1 @@
+"""SkillGit test suite."""

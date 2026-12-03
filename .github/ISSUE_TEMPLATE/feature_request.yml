@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a protocol, backend, benchmark, or usability improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: What research or integration problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the API, protocol, or workflow change.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and reproducibility impact
+      description: Consider private data, test leakage, merge determinism, and compatibility.
+    validations:
+      required: true

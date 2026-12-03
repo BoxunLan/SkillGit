@@ -1,0 +1,37 @@
+# Template for a real model run. Replace the model and data paths before use.
+[run]
+name = "openai-compatible-run"
+seed = 7
+output_dir = "../outputs/openai-compatible"
+
+[data]
+train = "../examples/data/train.jsonl"
+validation = "../examples/data/validation.jsonl"
+test = "../examples/data/test.jsonl"
+initial_skill = "../examples/skill.md"
+num_clients = 3
+partition_key = "type"
+
+[protocol]
+max_rounds = 6
+stop_after_consecutive_rejections = 2
+participation_rate = 0.67
+edit_budget_start = 4
+edit_budget_end = 2
+max_document_tokens = 4000
+max_experience_entries = 120
+privacy_max_attempts = 2
+validation_tolerance = 0.000000000001
+train_items_per_round = 4
+
+[backend]
+kind = "openai_compatible"
+model = "your-model-id"
+base_url = "https://api.openai.com/v1"
+api_key_env = "SKILLGIT_API_KEY"
+timeout_s = 60
+max_retries = 2
+temperature = 0.0
+max_output_tokens = 2048
+token_limit_field = "max_tokens"
+privacy_mode = "model"

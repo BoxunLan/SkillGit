@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use SkillGit in research, please cite the accompanying paper."
+title: "SkillGit: Federated Skill Evolution via Version Control"
+type: software
+authors:
+  - name: "SkillGit Authors"
+version: 0.1.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/BoxunLan/SkillGit"
+abstract: "Federated evolution of one natural-language skill through privacy-filtered semantic commits and population-validated version control."
+keywords:
+  - agent skills
+  - federated learning
+  - natural-language optimization
+  - version control

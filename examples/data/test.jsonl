@@ -1,0 +1,12 @@
+{"id":"test-001","prompt":"6 + 7","expected":"13","metadata":{"type":"addition"}}
+{"id":"test-002","prompt":"14 + 9","expected":"23","metadata":{"type":"addition"}}
+{"id":"test-003","prompt":"17 + 8","expected":"25","metadata":{"type":"addition"}}
+{"id":"test-004","prompt":"25 + 16","expected":"41","metadata":{"type":"addition"}}
+{"id":"test-005","prompt":"10 - 3","expected":"7","metadata":{"type":"subtraction"}}
+{"id":"test-006","prompt":"19 - 8","expected":"11","metadata":{"type":"subtraction"}}
+{"id":"test-007","prompt":"28 - 13","expected":"15","metadata":{"type":"subtraction"}}
+{"id":"test-008","prompt":"41 - 17","expected":"24","metadata":{"type":"subtraction"}}
+{"id":"test-009","prompt":"4 * 5","expected":"20","metadata":{"type":"multiplication"}}
+{"id":"test-010","prompt":"6 * 9","expected":"54","metadata":{"type":"multiplication"}}
+{"id":"test-011","prompt":"12 * 5","expected":"60","metadata":{"type":"multiplication"}}
+{"id":"test-012","prompt":"14 * 7","expected":"98","metadata":{"type":"multiplication"}}

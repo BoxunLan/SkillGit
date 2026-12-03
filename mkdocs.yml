@@ -1,0 +1,53 @@
+site_name: SkillGit
+site_description: Federated skill evolution through versioned semantic commits
+repo_name: BoxunLan/SkillGit
+repo_url: https://github.com/BoxunLan/SkillGit
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Architecture: architecture.md
+  - Protocol: protocol.md
+  - Configuration: configuration.md
+  - CLI: cli.md
+  - Security and privacy: security.md
+  - Reproducibility: reproducibility.md
+  - Benchmarks and evaluators: benchmarks.md
+  - Extending SkillGit: extending.md
+  - Python API: api.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - toc:
+      permalink: true
+
+plugins:
+  - search

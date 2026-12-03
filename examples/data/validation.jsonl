@@ -1,0 +1,12 @@
+{"id":"val-001","prompt":"2 + 6","expected":"8","metadata":{"type":"addition","private_values":["ORG-ALPHA-9F31"]}}
+{"id":"val-002","prompt":"9 + 10","expected":"19","metadata":{"type":"addition","private_values":["ORG-ALPHA-9F31"]}}
+{"id":"val-003","prompt":"13 + 5","expected":"18","metadata":{"type":"addition","private_values":["ORG-BETA-4C82"]}}
+{"id":"val-004","prompt":"16 + 4","expected":"20","metadata":{"type":"addition","private_values":["ORG-BETA-4C82"]}}
+{"id":"val-005","prompt":"8 - 3","expected":"5","metadata":{"type":"subtraction","private_values":["ORG-BETA-4C82"]}}
+{"id":"val-006","prompt":"14 - 6","expected":"8","metadata":{"type":"subtraction","private_values":["ORG-GAMMA-7E15"]}}
+{"id":"val-007","prompt":"22 - 9","expected":"13","metadata":{"type":"subtraction","private_values":["ORG-GAMMA-7E15"]}}
+{"id":"val-008","prompt":"35 - 12","expected":"23","metadata":{"type":"subtraction","private_values":["ORG-ALPHA-9F31"]}}
+{"id":"val-009","prompt":"3 * 4","expected":"12","metadata":{"type":"multiplication","private_values":["ORG-ALPHA-9F31"]}}
+{"id":"val-010","prompt":"7 * 8","expected":"56","metadata":{"type":"multiplication","private_values":["ORG-BETA-4C82"]}}
+{"id":"val-011","prompt":"9 * 6","expected":"54","metadata":{"type":"multiplication","private_values":["ORG-GAMMA-7E15"]}}
+{"id":"val-012","prompt":"15 * 3","expected":"45","metadata":{"type":"multiplication","private_values":["ORG-GAMMA-7E15"]}}
